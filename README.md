@@ -2,49 +2,63 @@
 
 # Soc Ops
 
-Social Bingo game for in-person mixers. Find people who match the questions and get 5 in a row!
+A playful social bingo experience built with Blazor and .NET 10.
 
-🎮 **[Play the Game](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/)** • 📚 **[View Lab Guide](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/)**
+Bring your next meetup or workshop to life by using fun conversation prompts to find people with shared experiences and earn five squares in a row.
 
----
-
-## 📚 Lab Guide
-
-| Part | Title |
-|------|-------|
-| [**00**](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/step.html?step=00-overview) | Overview & Checklist |
-| [**01**](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/step.html?step=01-setup) | Setup & Context Engineering |
-| [**02**](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/step.html?step=02-design) | Design-First Frontend |
-| [**03**](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/step.html?step=03-quiz-master) | Custom Quiz Master |
-| [**04**](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/step.html?step=04-multi-agent) | Multi-Agent Development |
-
-> 📝 Lab guides are also available in the [`workshop/`](workshop/) folder for offline reading.
+- 🎯 Ideal for icebreakers, networking sessions, and team events
+- 🚀 Built as a modern Blazor WebAssembly app
+- 🧠 Includes workshop-ready learning content for frontend and cloud tooling
 
 ---
 
-## Prerequisites
+## Why Soc Ops?
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) or higher
+`Soc Ops` turns networking into a game:
 
-## Open in GitHub Codespaces (optional)
+- **Meet new people fast** with engaging yes/no bingo prompts
+- **Encourage genuine conversation** across a room
+- **Track progress visually** with an interactive bingo board
+- **Run it locally** with .NET 10 or deploy as a static web app
 
-After creating your own repo from this template:
+---
 
-1. Open your repo on GitHub
-2. Click **Code** → **Codespaces** → **Create codespace on main**
-3. Wait for the devcontainer to finish setup
-4. From the repository root, run:
-   ```bash
-   cd SocOps
-   dotnet run
-   ```
-
-## Run
+## Quick start
 
 ```bash
 cd SocOps
 dotnet run
 ```
+
+Then open `http://localhost:5166` in your browser.
+
+---
+
+## Highlights
+
+- **Interactive game board** powered by Blazor components
+- **Reusable UI** in `SocOps/Components`
+- **Game logic services** in `SocOps/Services`
+- **Sample data and questions** in `SocOps/Data`
+
+---
+
+## Workshop content
+
+This repository also contains a guided workshop with step-by-step lessons in the `workshop/` folder.
+
+- `workshop/00-overview.md` — project intro and setup
+- `workshop/01-setup.md` — environment and tooling
+- `workshop/02-design.md` — frontend design and components
+- `workshop/03-quiz-master.md` — game logic and questions
+- `workshop/04-multi-agent.md` — advanced workflow examples
+- `workshop/05-complete.md` — wrap-up and next steps
+
+---
+
+## Prerequisites
+
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
 ## Build
 
@@ -53,4 +67,17 @@ cd SocOps
 dotnet build
 ```
 
-Deploys automatically to GitHub Pages on push to `main`.
+---
+
+## Lab guide
+
+Explore the full guided experience online or locally:
+
+- [Live Lab Guide](https://dotnet-presentations.github.io/vscode-github-copilot-agent-lab/docs/)
+- [Workshop folder](workshop/)
+
+---
+
+## GitHub Pages
+
+This project deploys automatically to GitHub Pages on push to `main`.
